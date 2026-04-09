@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(find D:DesktopCodeProjectsflareflare-mobile -not -path */node_modules/* -name *.tsx -o -name *.ts)"
+    ]
+  }
+}
